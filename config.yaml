@@ -1,0 +1,37 @@
+# MLOps Configuration for DeFi Credit Risk Prediction
+# Author: Lalith Kumar
+# Last Edit: 23/01/2026
+
+# Data Preparation Config
+subset_size: 50000  # Set to integer for subset, null for full dataset
+random_seed: 42
+test_size: 0.2
+knn_neighbors: 20
+cache_dir: 'cached_dataset'
+use_cache: true
+tsne_components: 3
+
+# Random Forest Config
+rf_n_estimators: 200
+rf_max_depth: 15
+
+# XGBoost Config
+xgb_num_rounds: 500
+xgb_early_stopping: 50
+xgb_use_gpu: true  # Set to false if no GPU available
+
+# R-GCN Config (optional - only if graph data needed)
+rgcn_hidden: 64
+rgcn_epochs: 200
+rgcn_lr: 0.005
+rgcn_patience: 30
+
+# Inference Config
+models_dir: 'outputs/models'
+artifacts_dir: 'outputs/artifacts'
+default_threshold: 0.61
+batch_size: 1000
+
+# Logging
+log_level: 'INFO'
+log_predictions: true

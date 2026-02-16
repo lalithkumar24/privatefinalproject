@@ -1,0 +1,27 @@
+# Core ML Libraries
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+torch>=2.0.0
+torch-geometric>=2.3.0
+xgboost>=2.0.0
+
+# Data Processing
+pyyaml>=6.0
+
+# Optional: Performance Enhancement
+scikit-learn-intelex>=2024.0.0  # Intel optimization for sklearn
+faiss-cpu>=1.7.4  # Fast nearest neighbors (or faiss-gpu if using GPU)
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Monitoring (optional)
+mlflow>=2.8.0  # For experiment tracking
+evidently>=0.4.0  # For data/model drift detection
+
+requests>=2.31.0
+web3>=6.11.0
+python-dotenv>=1.0.0
